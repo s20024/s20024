@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Plog ロゴ: 三色団子 (フラット版) -->
+  <!-- 串 -->
+  <line x1="94" y1="880" x2="309" y2="675" stroke="#F8A048" stroke-width="30" stroke-linecap="round"/>
+  <!-- 団子 (奥から: 青→桃→緑) -->
+  <circle cx="725" cy="289" r="144" fill="#DCEFFD" stroke="#A2C3DE" stroke-width="20"/>
+  <circle cx="513" cy="481" r="144" fill="#FED7DF" stroke="#F1B2C2" stroke-width="20"/>
+  <circle cx="309" cy="675" r="144" fill="#EDF9D0" stroke="#ADD181" stroke-width="20"/>
+</svg>

@@ -66,12 +66,12 @@
 
 ## Products
 
-### [<code><img alt="Portfolio" src="https://portfolio.s20024.com/favicon.ico" width="24" height="24" /></code>Portfolio](https://portfolio.s20024.com)
+### [<code><img alt="Portfolio" src="images/products/portfolio.svg" width="24" height="24" /></code>Portfolio](https://portfolio.s20024.com)
 
 s20024のポートフォリオになります。よかったら見ていってください。  
 three.jsとReactを用いて自分のDeskを3D表現してみました。  
 
-### [<code><img alt="Plog" src="https://plog.s20024.com/favicon.ico" width="24" height="24" /></code>Plog](https://plog.s20024.com)
+### [<code><img alt="Plog" src="images/products/plog.svg" width="24" height="24" /></code>Plog](https://plog.s20024.com)
 
 ただの技術ブログ?日常ブログ?個人メモ?です。※`Programing + Blog = Plog`です。  
 [チャット](https://plog.s20024.com/chat)にて下記↓↓にて記載しているMCPを利用したAIAgentと会話ができます。気になる方はご利用してみてください。※僕の紹介を「ずんだもん」が行ってくれます。
@@ -81,7 +81,7 @@ three.jsとReactを用いて自分のDeskを3D表現してみました。
 MCPのurlは「`https://backend.s20024.com/mcp/profile`」です。  
 AIを通して`うちの会社は主にPHPで開発を行っていますが、屋良さんはうちの会社に向いていますか？`のように質問してみてください。
 
-### [<code><img alt="Junks" src="https://junks.s20024.com/favicon.ico" width="24" height="24" /></code>Junks](https://junks.s20024.com/)
+### [<code><img alt="Junks" src="images/products/junks.svg" width="24" height="24" /></code>Junks](https://junks.s20024.com/)
 
 Junksは、「勉強の合間に作成したもの」や「学生の頃に作成した作品」、「もう利用しなくなったサイト」などを残しておく用のいわゆる`ガラクタ置き場`になります。  
 それぞれ動作する状況で、これまでの作品を置いておく場として作成しています。
