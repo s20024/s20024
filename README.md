@@ -66,7 +66,7 @@
 
 ## Project Yulu
 
-[Project Yulu](https://www.project-yulu.com)は、沖縄で開発している3人のチームです。
+[<code><img alt="Project Yulu" src="images/yulu/project-yulu.svg" width="20" height="20" /></code>Project Yulu](https://www.project-yulu.com)は、沖縄で開発している3人のチームです。
 
 ### [<code><img alt="YuluSite" src="images/yulu/yulu-site.svg" width="24" height="24" /></code>YuluSite](https://yulu-site.com)
 
