@@ -64,6 +64,20 @@
 <code><img height="20" src="images/copilot.svg" alt="github copilot" /></code>
 <code><img height="20" src="images/claude-code.svg" alt="claude code" /></code>
 
+## Project Yulu
+
+[Project Yulu](https://www.project-yulu.com)は、沖縄で開発している3人のチームです。
+
+### [<code><img alt="YuluSite" src="images/yulu/yulu-site.svg" width="24" height="24" /></code>YuluSite](https://yulu-site.com)
+
+ヒアリングから始める、ホームページの制作・運用サービスです。  
+公開後は、ひとつの管理画面から自分で更新できます。
+
+### [<code><img alt="YuluTrai" src="images/yulu/yulu-trai.svg" width="24" height="24" /></code>YuluTrai](https://yulu-trai.com) ※先行公開中
+
+気になるAIを、100円から試せるアプリです。  
+月額料金はなく、使ったぶんだけで利用できます。
+
 ## Products
 
 ### [<code><img alt="Portfolio" src="images/products/portfolio.svg" width="24" height="24" /></code>Portfolio](https://portfolio.s20024.com)
